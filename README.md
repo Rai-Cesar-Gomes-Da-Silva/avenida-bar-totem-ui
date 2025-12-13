@@ -12,11 +12,12 @@ O sistema simula o totem de autoatendimento utilizado no bar fictício "Avenida 
 - Requisitos, regras de negócio e casos de uso.
 - Estrutura organizada para navegação.
 
-### :paperclip: Link para visualizar o protótipo (recomendado)
+#### :paperclip: Link para visualizar o protótipo (recomendado)
 
 :arrow_right: Figma (visualização completa):
 https://www.figma.com/design/ri31fWw9zIp8JmzYa8MBbs/projeto_IHC?node-id=0-1&t=EDfg5kPCkwsbTfqG-1
 
+---
 ### :open_file_folder: Estrutura do repositório
 
 ```Pages/design-system/```
@@ -48,7 +49,7 @@ Fluxos gerais do sistema:
 - Fluxo completo
 - Fluxos individuais por etapa
 
-
+---
 ### :hammer_and_pick: Tecnologias Utilizadas
 
 - **Figma (plano gratuito)**: construção do protótipo
@@ -63,12 +64,12 @@ Fluxos gerais do sistema:
 
 - **GIMP (GNU Image Manipulation Program)**: edição de imagens
 
-
+---
 ### :mag: Detalhes do Protótipo
 
 - Desenvolvido para monitores Full HD (1920×1080) ou verticais nativos 1080×1920.
 - Criado usando um monitor comum, sem calibração profissional → pequenas variações de cor podem ocorrer.
-
+---
 ### :bulb: Pontos para Melhorias Futuras
 
 - Criar todas as telas completas para cada interação do usuário.
